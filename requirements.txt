@@ -1,0 +1,33 @@
+# Excel to HTML Converter Requirements
+# Advanced AI/ML Edition
+
+# Core Excel processing
+openpyxl>=3.1.0
+pandas>=2.0.0
+xlrd>=2.0.0
+xlsxwriter>=3.0.0
+
+# Template engine
+jinja2>=3.1.0
+
+# Data processing & AI/ML
+numpy>=1.24.0
+
+# Image processing
+Pillow>=10.0.0
+
+# HTML/XML processing  
+lxml>=4.9.0
+beautifulsoup4>=4.12.0
+
+# Optional: Web framework for API
+# flask>=2.3.0
+
+# Optional: Advanced data analysis
+# scipy>=1.10.0
+# scikit-learn>=1.3.0
+# matplotlib>=3.7.0
+
+# Development tools (optional)
+# jupyter>=1.0.0
+# pytest>=7.0.0
